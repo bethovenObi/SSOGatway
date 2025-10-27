@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32319.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Eskadenia.Framework.EH.Core.CoreIntegration", "Eskadenia.Framework.EH.Core.CoreIntegration.csproj", "{CA2F1F6E-7142-4851-BD90-5494F104E0B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eskadenia.Framework.EH.Core.CoreIntegration.TestAPI", "..\Eskadenia.Framework.EH.Core.CoreIntegration.TestAPI\Eskadenia.Framework.EH.Core.CoreIntegration.TestAPI.csproj", "{45BE1272-EA45-4B5C-8019-3E079A18277B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA2F1F6E-7142-4851-BD90-5494F104E0B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA2F1F6E-7142-4851-BD90-5494F104E0B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA2F1F6E-7142-4851-BD90-5494F104E0B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA2F1F6E-7142-4851-BD90-5494F104E0B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45BE1272-EA45-4B5C-8019-3E079A18277B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45BE1272-EA45-4B5C-8019-3E079A18277B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45BE1272-EA45-4B5C-8019-3E079A18277B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45BE1272-EA45-4B5C-8019-3E079A18277B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A2FC11E-04DF-44BA-B5F2-F22DB353FAE3}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 3
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://tfs-2017:8080/tfs/eh-sharedtools
+		SccProjectUniqueName0 = Eskadenia.Framework.EH.Core.CoreIntegration.csproj
+		SccLocalPath0 = .
+		SccLocalPath1 = .
+		SccProjectUniqueName2 = ..\\Eskadenia.Framework.EH.Core.CoreIntegration.TestAPI\\Eskadenia.Framework.EH.Core.CoreIntegration.TestAPI.csproj
+		SccProjectName2 = ../Eskadenia.Framework.EH.Core.CoreIntegration.TestAPI
+		SccLocalPath2 = ..\\Eskadenia.Framework.EH.Core.CoreIntegration.TestAPI
+	EndGlobalSection
+EndGlobal
